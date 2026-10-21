@@ -1,6 +1,3 @@
----
-title: FAQ
----
 #### **1. Aplikacja nie chce się uruchomić lub rzuca błędami o braku konfiguracji / braku połączenia z bazą**
 
 * **Przyczyna:** Brak pliku `.env`. Domyślnie w repozytorium znajduje się tylko plik szablonowy.
