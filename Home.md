@@ -12,8 +12,3 @@ Główne technologie wykorzystywane w projekcie:
 - **Entity Framework Core** – ORM do komunikacji z bazą danych
 - **MailPit** – Narzędzie do lokalnego testowania wysyłki wiadomości e-mail
 - **Docker & Docker Compose** – Zarządzanie środowiskiem uruchomieniowym
-
-## Szybka nawigacja
-
-- Przejdź do: [[Uruchomienie projektu|Uruchomienie-projektu]]
-- Przejdź do: [[Zarządzanie bazą danych|Baza-danych-i-migracje]]
