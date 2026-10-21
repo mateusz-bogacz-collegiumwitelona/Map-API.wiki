@@ -1,9 +1,4 @@
----
-title: Autorskie rozwiązania
----
-# Customowe rozwiązania w projekcie Backend
-
-Na tej stronie znajduje się opis niestandardowych rozwiązań zaimplementowanych w projekcie.
+### Na tej stronie znajduje się opis niestandardowych rozwiązań zaimplementowanych w projekcie.
 
 
 ---
