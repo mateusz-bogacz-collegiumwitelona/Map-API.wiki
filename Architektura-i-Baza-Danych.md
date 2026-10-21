@@ -1,6 +1,3 @@
----
-title: Architektura i Baza Danych
----
 # Schemat Bazy (ERD)
 ![erd diagram](./erd_diagram.png)
 
