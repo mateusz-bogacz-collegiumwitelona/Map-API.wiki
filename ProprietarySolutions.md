@@ -76,20 +76,6 @@ Modele bazodanowe aplikacji i enumy.
 
 Warstwa biznesowa aplikacji, zawierająca kluczowe elementy logiki systemu.
 
-
-### 4.2 Helpers
-
-Pliki pomocnicze:
-
-- **`BasicHelper.cs`** – podstawowy helper zawierający metodę weryfikującą uprawnienia administratora oraz standaryzujący nazwy przy operacji soft delete.
-- **`EquipmentQueryExtension.cs`** – metody sortowania, filtrowania i wyszukiwania dla encji Equipment.
-- **`UserQueryExtension.cs`** – metody sortowania i wyszukiwania dla encji Users.
-- **`PaginationHelper.cs`** – metody wspierające paginację danych.
-
-### 4.3 DependencyInjection.cs
-
-Plik odpowiedzialny za rejestrację serwisów w kontenerze Dependency Injection. Dzięki temu aplikacja wie, jakie implementacje należy tworzyć oraz w jakim cyklu życia (lifetime) mają one działać.
-
 ## 5 Email (do zrobienia)
 
 Konfiguracja mechanizmu mailingu:
