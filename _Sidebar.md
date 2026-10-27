@@ -10,6 +10,7 @@
 3. [Architektura i Baza Danych](Architektura-i-Baza-Danych)
    1. [Schemat Bazy (ERD)](Architektura-i-Baza-Danych#schemat-bazy-erd)
    2. [Figma](Architektura-i-Baza-Danych#figma)
+   3. [Kody Błędów](Kody_błędów)
 4. [Autorskie rozwiązania](Autorskie-rozwiązania)
    1. [API](Autorskie-rozwiązania#1-api)
    2. [Infrastructure](Autorskie-rozwiązania#2-infrastructure)
