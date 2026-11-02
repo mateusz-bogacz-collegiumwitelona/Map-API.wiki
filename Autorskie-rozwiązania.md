@@ -47,15 +47,24 @@ Obecnie znajdują się tam takie pliki :
 
 Katalog zawiera fabrykę tworzącą pozorowane (fake) połączenie do bazy danych, umożliwiające tworzenie migracji bez konieczności uruchamiania Dockera.
 
-### 2.4 AppDbContext
+### 2.4 Interceptors
+Zawiera interceptory EF Core — mechanizmy działające jak middleware dla bazy danych, które przechwytują operacje zapisu (`SaveChanges`) przed ich wykonaniem. Pozwalają one na automatyczne i scentralizowane modyfikowanie stanu encji, dzięki czemu unikamy powtarzalnej logiki w serwisach biznesowych.
+
+Obecnie mamy jeden taki interceptor — `SoftDeleteInterceptor.cs`, który obsługuje:
+* **Soft Delete:** Wywołanie `_context.Remove(entity)` nie usuwa fizycznie wiersza z bazy danych — interceptor zamienia operację na aktualizację (`EntityState.Modified`), ustawiając flagi `IsDeleted = true` oraz `DeletedAt`.
+* **Auditing:** Automatycznie uzupełnia pola audytowe (`CreatedAt`, `UpdatedAt`) przy dodawaniu i modyfikacji encji implementujących `IAuditableEntity`.
+
+> **Uwaga:** Interceptor działa na poziomie Change Trackera i metody `SaveChanges()`. Masowe operacje bezpośrednio w bazie (np. `ExecuteDeleteAsync()`, `ExecuteUpdateAsync()`) omijają Change Tracker, a tym samym nie uruchamiają logiki interceptora.
+
+### 2.5 AppDbContext
 
 Główna konfiguracja bazy danych aplikacji. Pełni rolę pośrednika między kodem C# a bazą danych – Entity Framework Core wykorzystuje go do rozpoznawania istniejących tabel, relacji między nimi oraz sposobu mapowania obiektów na rekordy w bazie.
 
-### 2.5 Seeder
+### 2.6 Seeder
 
 Seeder odpowiedzialny za wstawianie danych testowych do bazy.
 
-### 2.6 DependencyInjection.cs
+### 2.7 DependencyInjection.cs
 
 Plik konfigurujący warstwę infrastruktury. Rejestruje połączenie z bazą danych oraz mechanizm uwierzytelniania (Identity) w kontenerze Dependency Injection, dzięki czemu pozostałe części aplikacji mogą z nich korzystać.
 
