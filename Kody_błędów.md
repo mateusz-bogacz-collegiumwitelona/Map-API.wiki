@@ -1,11 +1,52 @@
-# Uruchomienie i obsługa projektu
- *Tu są zammieszczane autrskie kody błędów użyte w aplikacji.*
+# Kody błędów
+*Tu są zamieszczane autorskie kody błędów użyte w aplikacji. Źródło: `Domain/Const/ErrorCodes.cs`.*
 
-## Postawowe / Basic
-| Kod               | Znaczenie                              |
-|-------------------|----------------------------------------|
-| INVALID_OPERATION | **Nieprawidłowa operacja**             |
-| NOT_FOUND         | **Nie znaleziono danych**              |
-| BAD_REQUEST       | **Zły request**                        |
-| INTERNAL_ERROR    | **Błąd serwera**                       |
-| VALIDATION_ERROR  | **Błąd danych wejściowych/validacji**  |
+## Autoryzacja / Auth
+| Kod      | Znaczenie                                                        |
+|----------|------------------------------------------------------------------|
+| AUTH_001 | **Nieprawidłowy email lub hasło**                                |
+| AUTH_002 | **Email niepotwierdzony**                                        |
+| AUTH_003 | **Nieprawidłowy lub wygasły refresh token**                      |
+| AUTH_004 | **Konto tymczasowo zablokowane po zbyt wielu nieudanych logowaniach** |
+| AUTH_005 | **Konto zbanowane**                                              |
+
+## Walidacja / Validation
+| Kod     | Znaczenie                                  |
+|---------|--------------------------------------------|
+| VAL_001 | **Błąd danych wejściowych/walidacji**      |
+| VAL_002 | **Nieprawidłowy numer strony**             |
+| VAL_003 | **Nieprawidłowy rozmiar strony**           |
+
+## Podstawowe / Common
+| Kod           | Znaczenie                                                   |
+|---------------|-------------------------------------------------------------|
+| COMMON_001    | **Nieprawidłowa operacja**                                  |
+| COMMON_002    | **Nie znaleziono danych**                                   |
+| COMMON_003    | **Zły request**                                             |
+| COMMON_004    | **Błąd serwera**                                            |
+| COMMON_005    | **Zbyt wiele żądań (rate limit)**                           |
+| COMMON_006    | **Nieprawidłowy identyfikator (pusty GUID)**                |
+| ACCESS_DENIED | **Brak dostępu**                                            |
+
+## Użytkownik / User
+| Kod     | Znaczenie                                          |
+|---------|----------------------------------------------------|
+| USR_001 | **Nieprawidłowe imię**                             |
+| USR_002 | **Nieprawidłowe nazwisko**                         |
+| USR_003 | **Nieprawidłowe bio**                              |
+| USR_004 | **Nieprawidłowy adres email**                      |
+| USR_005 | **Email jest już zajęty**                          |
+| USR_006 | **Nowy email jest taki sam jak obecny**            |
+| USR_007 | **Email już istnieje** (obecnie nieużywany)        |
+
+## Weryfikacja / Verification
+| Kod     | Znaczenie                                     |
+|---------|-----------------------------------------------|
+| VER_001 | **Nieprawidłowy kod weryfikacyjny**           |
+| VER_002 | **Kod weryfikacyjny wygasł**                  |
+| VER_003 | **Przekroczono limit prób**                   |
+
+## Podróże / Trip
+| Kod      | Znaczenie                                  |
+|----------|--------------------------------------------|
+| TRIP_001 | **Nieprawidłowy rok w filtrze**            |
