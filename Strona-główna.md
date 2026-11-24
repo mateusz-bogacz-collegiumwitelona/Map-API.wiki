@@ -12,3 +12,9 @@ Główne technologie wykorzystywane w projekcie:
 - **Entity Framework Core** – ORM do komunikacji z bazą danych
 - **MailPit** – Narzędzie do lokalnego testowania wysyłki wiadomości e-mail
 - **Docker & Docker Compose** – Zarządzanie środowiskiem uruchomieniowym
+## Ważne linki i środowiska
+
+|     Usługa       |                  Adres                      |              Opis            |
+|------------------|---------------------------------------------|------------------------------|
+| **API (Serwer)** | `https://api.myadventureandplaces.pl/`      | Główny adres serwera API     |
+| **Panel Admina** | `https://www.myadventureandplaces.pl/login` | Webowy panel administracyjny |

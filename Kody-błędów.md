@@ -38,6 +38,7 @@
 | USR_005 | **Email jest już zajęty**                          |
 | USR_006 | **Nowy email jest taki sam jak obecny**            |
 | USR_007 | **Email już istnieje** (obecnie nieużywany)        |
+| USR_008 | **Nie znaleziono użytkownika**                     |
 
 ## Weryfikacja / Verification
 | Kod     | Znaczenie                                     |
@@ -50,3 +51,16 @@
 | Kod      | Znaczenie                                  |
 |----------|--------------------------------------------|
 | TRIP_001 | **Nieprawidłowy rok w filtrze**            |
+
+## Bany i zgłoszenia / Ban & Report
+| Kod     | Znaczenie                                   |
+|---------|---------------------------------------------|
+| BAN_001 | **Treść zgłoszenia jest pusta**             |
+| BAN_002 | **Treść zgłoszenia jest za długa**          |
+| BAN_003 | **Treść zgłoszenia jest za krótka**         |
+| BAN_004 | **Nie znaleziono zgłoszenia**               |
+| BAN_005 | **Zgłoszenie zostało już rozpatrzone**      |
+| BAN_006 | **Użytkownik jest już zbanowany**           |
+| BAN_007 | **Nieprawidłowy czas trwania bana**         |
+| BAN_008 | **Niedozwolony czas trwania bana**          |
+| BAN_009 | **Użytkownik nie jest zbanowany**           |
